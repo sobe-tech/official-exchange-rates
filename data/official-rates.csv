@@ -1,32 +1,32 @@
 page,base,code,rate,rate_kind,bank,bank_date,base_bank_date,own_usd,gap_pct,gap_source,gap_day,gap_fallback,snapshot_utc
-https://fx.sobeinvest.com/es/for/argentina/,USD,ARS,1605.0,official,Central Bank of Argentina,2026-11-27,,yes,5,DolarApi Blue,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/bangladesh/,USD,BDT,124.75,official,Bangladesh Bank,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/cuba/,USD,CUP,879.0,official,Central Bank of Cuba,2026-11-30,,yes,5,elTOQUE,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/es/for/cuba/,USD,CUP,879.0,official,Central Bank of Cuba,2026-11-30,,yes,5,elTOQUE,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ar/for/algeria/,EUR,DZD,150.3129,official,Bank of Algeria,2026-11-30,,yes,100,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/fr/for/algerie/,EUR,DZD,150.3129,official,Bank of Algeria,2026-11-30,,yes,100,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ar/for/egypt/,USD,EGP,54.6304,official,Central Bank of Egypt,2026-11-29,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/egypt/,USD,EGP,54.6304,official,Central Bank of Egypt,2026-11-29,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/ethiopia/,USD,ETB,161.4971,official,National Bank of Ethiopia,2026-11-30,,yes,20,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/india/,USD,INR,92.5699,official,Reserve Bank of India,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ar/for/iraq/,USD,IQD,1505.0,official,Central Bank of Iraq,2026-11-26,,yes,15,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/iraq/,USD,IQD,1505.0,official,Central Bank of Iraq,2026-11-26,,yes,15,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/kenya/,USD,KES,130.11,official,Central Bank of Kenya,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ru/for/kyrgyzstan/,RUB,KGS,1.061683,cross_of_two_banks,National Bank of the Kyrgyz Republic,2026-12-01,2026-11-28,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ru/for/kazakhstan/,RUB,KZT,5.547462,cross_of_two_banks,National Bank of Kazakhstan,2026-12-01,2026-11-28,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ar/for/libya/,USD,LYD,6.4826,official,Central Bank of Libya,2026-11-30,,yes,80,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ar/for/morocco/,EUR,MAD,10.9791,official,Bank Al-Maghrib,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/fr/for/maroc/,EUR,MAD,10.9791,official,Bank Al-Maghrib,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/maldives/,USD,MVR,15.42,official,Maldives Monetary Authority,2026-11-30,,yes,60,usdmvr.com,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/malawi/,USD,MWK,1734.0118,official,Reserve Bank of Malawi,2026-11-30,,yes,180,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/nigeria/,USD,NGN,1366.9529,official,Central Bank of Nigeria,2026-11-27,,yes,5,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/nb/for/norge/,EUR,NOK,10.7135,official,Norges Bank,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/philippines/,USD,PHP,63.7,official,Bangko Sentral ng Pilipinas,2026-11-27,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/for/pakistan/,USD,PKR,276.4132,official,State Bank of Pakistan,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ru/for/tajikistan/,RUB,TJS,0.112678,calculated_cross,National Bank of Tajikistan,2026-11-30,2026-11-28,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ar/for/tunisia/,EUR,TND,3.4035,official,Central Bank of Tunisia,2026-11-27,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/fr/for/tunisie/,EUR,TND,3.4035,official,Central Bank of Tunisia,2026-11-27,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/tr/for/turkiye/,EUR,TRY,55.3346,official,Central Bank of Türkiye,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/tr/for/dolar/,USD,TRY,50.7195,official,Central Bank of Türkiye,2026-11-30,,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/ru/for/uzbekistan/,RUB,UZS,146.070652,cross_of_two_banks,Central Bank of Uzbekistan,2026-11-28,2026-11-28,yes,,,,,2026-11-30T18:00:02Z
-https://fx.sobeinvest.com/es/for/venezuela/,USD,VES,928.5454,official,Central Bank of Venezuela,2026-11-30,,yes,15,Yadio USDT P2P,2026-11-30,no,2026-11-30T18:00:02Z
+https://fx.sobeinvest.com/es/for/argentina/,USD,ARS,1621.0,official,Central Bank of Argentina,2026-12-04,,yes,5,DolarApi Blue,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/bangladesh/,USD,BDT,124.675,official,Bangladesh Bank,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/cuba/,USD,CUP,906.0,official,Central Bank of Cuba,2026-12-07,,yes,5,elTOQUE,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/es/for/cuba/,USD,CUP,906.0,official,Central Bank of Cuba,2026-12-07,,yes,5,elTOQUE,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ar/for/algeria/,EUR,DZD,150.0504,official,Bank of Algeria,2026-12-07,,yes,90,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/fr/for/algerie/,EUR,DZD,150.0504,official,Bank of Algeria,2026-12-07,,yes,90,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ar/for/egypt/,USD,EGP,54.05515,official,Central Bank of Egypt,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/egypt/,USD,EGP,54.05515,official,Central Bank of Egypt,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/ethiopia/,USD,ETB,161.4425,official,National Bank of Ethiopia,2026-12-07,,yes,20,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/india/,USD,INR,92.6882,official,Reserve Bank of India,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ar/for/iraq/,USD,IQD,1505.0,official,Central Bank of Iraq,2026-12-06,,yes,15,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/iraq/,USD,IQD,1505.0,official,Central Bank of Iraq,2026-12-06,,yes,15,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/kenya/,USD,KES,130.2,official,Central Bank of Kenya,2026-12-04,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ru/for/kyrgyzstan/,RUB,KGS,1.050448,cross_of_two_banks,National Bank of the Kyrgyz Republic,2026-12-08,2026-12-05,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ru/for/kazakhstan/,RUB,KZT,5.508575,cross_of_two_banks,National Bank of Kazakhstan,2026-12-08,2026-12-05,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ar/for/libya/,USD,LYD,6.506,official,Central Bank of Libya,2026-12-07,,yes,90,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ar/for/morocco/,EUR,MAD,11.0046,official,Bank Al-Maghrib,2026-12-04,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/fr/for/maroc/,EUR,MAD,11.0046,official,Bank Al-Maghrib,2026-12-04,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/maldives/,USD,MVR,15.42,official,Maldives Monetary Authority,2026-12-07,,yes,60,usdmvr.com,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/malawi/,USD,MWK,1734.0118,official,Reserve Bank of Malawi,2026-12-07,,yes,110,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/nigeria/,USD,NGN,1385.0655,official,Central Bank of Nigeria,2026-12-04,,yes,10,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/nb/for/norge/,EUR,NOK,10.744,official,Norges Bank,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/philippines/,USD,PHP,64.05,official,Bangko Sentral ng Pilipinas,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/for/pakistan/,USD,PKR,276.4132,official,State Bank of Pakistan,2026-11-30,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ru/for/tajikistan/,RUB,TJS,0.111643,calculated_cross,National Bank of Tajikistan,2026-12-07,2026-12-05,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ar/for/tunisia/,EUR,TND,3.3544,official,Central Bank of Tunisia,2026-12-04,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/fr/for/tunisie/,EUR,TND,3.3544,official,Central Bank of Tunisia,2026-12-04,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/tr/for/turkiye/,EUR,TRY,55.2517,official,Central Bank of Türkiye,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/tr/for/dolar/,USD,TRY,50.9287,official,Central Bank of Türkiye,2026-12-07,,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/ru/for/uzbekistan/,RUB,UZS,144.935607,cross_of_two_banks,Central Bank of Uzbekistan,2026-12-05,2026-12-05,yes,,,,,2026-12-07T18:00:02Z
+https://fx.sobeinvest.com/es/for/venezuela/,USD,VES,936.3518,official,Central Bank of Venezuela,2026-12-07,,yes,15,Yadio USDT P2P,2026-12-07,no,2026-12-07T18:00:02Z
